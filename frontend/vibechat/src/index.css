@@ -1,0 +1,60 @@
+/* @import "tailwindcss";
+
+@theme {
+  --font-sans: 'Inter', system-ui, sans-serif;
+}
+
+.card {
+  @apply bg-white dark:bg-gray-900 border border-gray-200 dark:border-gray-800 rounded-3xl shadow-xl;
+} */
+
+@import "tailwindcss";
+
+/* Theme customization */
+@theme {
+  --font-sans: 'Inter', system-ui, sans-serif;
+}
+
+/* Base styles */
+body {
+  @apply font-sans bg-gray-50 dark:bg-gray-950 text-gray-800 dark:text-gray-200;
+}
+
+/* Reusable card */
+.card {
+  @apply bg-white dark:bg-gray-900 border border-gray-200 dark:border-gray-800 rounded-3xl shadow-xl p-5;
+}
+
+/* Button styles */
+.btn {
+  @apply px-4 py-2 rounded-xl font-medium transition-all duration-200;
+}
+
+.btn-primary {
+  @apply bg-indigo-600 text-white hover:bg-indigo-700 active:scale-95;
+}
+
+.btn-secondary {
+  @apply bg-gray-200 dark:bg-gray-800 hover:bg-gray-300 dark:hover:bg-gray-700;
+}
+
+/* Input fields */
+.input {
+  @apply w-full px-4 py-2 rounded-xl border border-gray-300 dark:border-gray-700 
+         bg-white dark:bg-gray-900 focus:outline-none focus:ring-2 
+         focus:ring-indigo-500;
+}
+
+/* Scrollbar (nice for chat UI) */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}

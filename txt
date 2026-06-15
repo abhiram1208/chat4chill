@@ -1,0 +1,7 @@
+npm install express mongoose socket.io cors dotenv bcryptjs jsonwebtoken cookie-parser
+
+
+
+npm install axios socket.io-client react-router-dom
+
+npm install react-icons react-hot-toast
